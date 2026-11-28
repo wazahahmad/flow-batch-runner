@@ -1,0 +1,21 @@
+# Local settings, prompts, history and diagnostics
+/.runtime/
+/matching-audit.json
+*.log
+.env
+.env.*
+
+# Local archives and generated video
+/_archive/
+/releases/
+Batch_[0-9]*/
+*.mp4
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+Thumbs.db
